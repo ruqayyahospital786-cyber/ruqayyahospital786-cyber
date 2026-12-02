@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "About",
-  "Ruqayya Medical Center is a trusted multi-specialty hospital in Nespak Housing Scheme, Lahore — accessible, patient-centered care with modern facilities."
+  "Ruqayya Medical Center is a trusted multi-specialty hospital in PGECHS Phase 1, near WAPDA Town, Lahore — accessible, patient-centered care with modern facilities."
 );
 
 export default function AboutPage() {
@@ -36,13 +36,13 @@ export default function AboutPage() {
       <div className="mx-auto mt-12 max-w-3xl space-y-6 text-[1.05rem] leading-relaxed">
         <p className="text-lg text-muted-foreground">{hospital.description}</p>
         <p>
-          Lahore has no shortage of large campuses. What Nespak and Township
+          Lahore has no shortage of large campuses. What PGECHS and WAPDA Town
           still need is a place that is open when something goes wrong at night,
           staffed by specialists people already trust, and close enough that a
           parent does not spend the appointment in traffic.
         </p>
         <p>
-          Ruqayya Medical Center is that building on Sutlej Avenue: emergency
+          Ruqayya Medical Center is that building at 103 C-2, PGECHS Phase 1: emergency
           and critical care that never close; outpatient clinics for surgery,
           gynecology, general medicine, and psychology; an in-house digital
           X-ray lab; a
@@ -51,15 +51,16 @@ export default function AboutPage() {
           online consultations when travel is the barrier.
         </p>
         <p>
-          The consultant panel includes Prof. Dr. Waseem Iqbal, Prof. Dr.
-          Mohammad Akmal Shafiq, Dr. Waqas Ahmad Bhullar, Dr. Shazia Ali, Dr.
-          Asim Suhail, Ms. Najma Badar, and Dr. Faisal.
+          The consultant panel is led by Prof. Dr. Waseem Iqbal, founder and
+          owner of the center, together with Dr. Mohammad Akmal Shafiq,
+          Dr. Waqas Ahmad Bhullar, Dr. Shazia Ali, Dr. Asim Suhail, Ms. Najma
+          Badar, Dr. Faisal, Dr. Sana Ali, and Dr. Mehwish Ashfaq.
           Clinic lists change with operating days — reception always has the
           current one.
         </p>
         <p>
           We do not pretend to be a downtown corporate hospital. We aim to be
-          the most reliable medical center within reach of Ghazi Chowk: rooms
+          the most reliable medical center near WAPDA Town: rooms
           you can see on this site, named doctors, and a desk that answers the
           phone.
         </p>

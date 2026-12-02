@@ -19,6 +19,7 @@ export const metadata = pageMeta(
 
 export default function AppointmentsPage() {
   const dummyWhatsapp = whatsappLink(dummyBookingMessage);
+  const dummyWhatsappAlt = whatsappLink(dummyBookingMessage, "alt");
   const dummyEmail = emailLink(
     `Appointment request — ${dummyBooking.name} — ${dummyBooking.doctor}`,
     dummyBookingMessage
@@ -34,15 +35,17 @@ export default function AppointmentsPage() {
           Message the desk. Do not wait on a booking portal.
         </h1>
         <p className="mt-4 leading-relaxed text-muted-foreground">
-          WhatsApp is the main path — it reaches {hospital.whatsappDisplay}{" "}
-          immediately. Email to {hospital.email} is the backup if WhatsApp is
-          not installed. Emergency still uses {hospital.phoneDisplay}.
+          WhatsApp is the main path — it reaches {hospital.whatsappDisplay} or{" "}
+          {hospital.whatsappAltDisplay} immediately. Email to {hospital.email}{" "}
+          is the backup if WhatsApp is not installed. Emergency still uses{" "}
+          {hospital.phoneDisplay}.
         </p>
         <p className="mt-8 rounded-2xl bg-muted px-4 py-3 text-sm leading-relaxed">
           A sample message is already filled in the form:{" "}
           <strong>{dummyBooking.name}</strong> for{" "}
           <strong>{dummyBooking.doctor}</strong>, {dummyBooking.when.toLowerCase()}.
-          Edit it, then send on WhatsApp to {hospital.whatsappDisplay}.
+          Edit it, then send on WhatsApp to {hospital.whatsappDisplay} or{" "}
+          {hospital.whatsappAltDisplay}.
         </p>
         <div className="mt-4 flex flex-col gap-3">
           <a
@@ -51,7 +54,15 @@ export default function AppointmentsPage() {
             rel="noreferrer"
             className={cn(buttonVariants({ variant: "outline" }), "h-11 px-5")}
           >
-            Open the sample WhatsApp message
+            Sample WhatsApp to {hospital.whatsappDisplay}
+          </a>
+          <a
+            href={dummyWhatsappAlt}
+            target="_blank"
+            rel="noreferrer"
+            className={cn(buttonVariants({ variant: "outline" }), "h-11 px-5")}
+          >
+            Sample WhatsApp to {hospital.whatsappAltDisplay}
           </a>
           <a href={dummyEmail} className="text-sm text-primary underline underline-offset-4">
             Or send that sample by email

@@ -19,7 +19,7 @@ export default function OgImage() {
         }}
       >
         <div style={{ fontSize: 28, letterSpacing: 6, textTransform: "uppercase" }}>
-          Nespak Housing Scheme · Lahore
+          PGECHS Phase 1 · Lahore
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 72, lineHeight: 1.05 }}>Ruqayya Medical Center</div>

@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Visit us",
-  "Find Ruqayya Medical Center at 103-C2, Nespak Housing Scheme, Lahore, near Ghazi Chowk. Open 24 hours. Call 0300 9400020."
+  "Find Ruqayya Medical Center at 103 C-2, PGECHS Phase 1, near WAPDA Town, Lahore. Open 24 hours. Call 0300 9400020."
 );
 
 export default function ContactPage() {
@@ -17,7 +17,7 @@ export default function ContactPage() {
         Location
       </p>
       <h1 className="mt-3 font-heading text-4xl text-ink sm:text-5xl">
-        Come to 103-C2. We are already open.
+        Come to 103 C-2, PGECHS Phase 1. We are already open.
       </h1>
       <div className="mt-10 overflow-hidden rounded-[2rem] ring-1 ring-foreground/10">
         <FacilityImage
@@ -29,7 +29,8 @@ export default function ContactPage() {
       </div>
       <p className="mt-4 max-w-2xl text-sm text-muted-foreground">
         The granite desk under the Ruqayya Medical Center mark. Prof. Dr. Waseem
-        Iqbal’s clinic is the door on the left; Chughtai Lab is on the right.
+        Iqbal, founder and owner, has his clinic as the door on the left;
+        Chughtai Lab is on the right.
         The corridor beyond is OPD.
       </p>
       <div className="mt-4 overflow-hidden rounded-[2rem] ring-1 ring-foreground/10">
@@ -78,6 +79,11 @@ export default function ContactPage() {
             <p>
               <a className="text-xl font-semibold" href={`https://wa.me/${hospital.whatsapp}`}>
                 {hospital.whatsappDisplay}
+              </a>
+            </p>
+            <p>
+              <a className="text-xl font-semibold" href={`https://wa.me/${hospital.whatsappAlt}`}>
+                {hospital.whatsappAltDisplay}
               </a>
             </p>
             <p className="mt-3 text-sm text-muted-foreground">Email</p>

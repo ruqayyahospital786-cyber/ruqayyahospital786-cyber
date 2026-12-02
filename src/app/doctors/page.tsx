@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Doctors",
-  "Meet the Ruqayya Medical Center panel: Prof. Dr. Waseem Iqbal, Prof. Dr. Mohammad Akmal Shafiq, Dr. Waqas Ahmad Bhullar, Dr. Shazia Ali, Dr. Asim Suhail, Ms. Najma Badar, and Dr. Faisal."
+  "Meet the Ruqayya Medical Center panel: Prof. Dr. Waseem Iqbal, Dr. Mohammad Akmal Shafiq, Dr. Waqas Ahmad Bhullar, Dr. Shazia Ali, Dr. Asim Suhail, Ms. Najma Badar, Dr. Faisal, Dr. Sana Ali, and Dr. Mehwish Ashfaq."
 );
 
 export default function DoctorsPage() {

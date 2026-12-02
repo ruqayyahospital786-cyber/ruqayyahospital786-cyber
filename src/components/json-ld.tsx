@@ -27,11 +27,6 @@ export function JsonLd() {
       postalCode: hospital.address.postalCode,
       addressCountry: "PK",
     },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: hospital.address.lat,
-      longitude: hospital.address.lng,
-    },
     openingHours: "Mo-Su 00:00-23:59",
     medicalSpecialty: services.map((s) => s.title),
     availableService: services.map((s) => ({

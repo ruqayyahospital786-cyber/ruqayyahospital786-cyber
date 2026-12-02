@@ -63,9 +63,9 @@ export function AppointmentForm({
     return true;
   }
 
-  function sendWhatsApp() {
+  function sendWhatsApp(number: "primary" | "alt" = "primary") {
     if (!requireContact()) return;
-    const url = whatsappLink(message);
+    const url = whatsappLink(message, number);
     const opened = window.open(url, "_blank", "noopener,noreferrer");
     if (!opened) window.location.href = url;
   }
@@ -92,7 +92,8 @@ export function AppointmentForm({
         </p>
         <h2 className="mt-2 font-heading text-3xl text-ink">Book by message</h2>
         <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-          Send opens WhatsApp to {hospital.whatsappDisplay}. Email goes to{" "}
+          Send opens WhatsApp to {hospital.whatsappDisplay} or{" "}
+          {hospital.whatsappAltDisplay}. Email goes to{" "}
           {hospital.email}. Nothing is stored on this website.
         </p>
       </div>
@@ -204,7 +205,16 @@ export function AppointmentForm({
       </div>
       <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
         <Button nativeButton type="submit" size="lg" className="h-11 px-5">
-          Send on WhatsApp
+          WhatsApp {hospital.whatsappDisplay}
+        </Button>
+        <Button
+          nativeButton
+          type="button"
+          size="lg"
+          className="h-11 px-5"
+          onClick={() => sendWhatsApp("alt")}
+        >
+          WhatsApp {hospital.whatsappAltDisplay}
         </Button>
         <Button
           nativeButton

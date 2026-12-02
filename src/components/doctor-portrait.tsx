@@ -45,13 +45,15 @@ export function DoctorPortrait({
   return (
     <div
       className={cn(
-        "flex flex-col items-center justify-center bg-muted px-3 text-center",
+        "flex flex-col items-center justify-center bg-cream px-3 text-center ring-1 ring-inset ring-foreground/10",
         className
       )}
     >
-      <span className="font-heading text-3xl text-ink">{initials(doctor.name)}</span>
-      <span className="mt-1 text-[11px] tracking-wide text-muted-foreground uppercase">
-        Portrait to follow
+      <span className="flex size-16 items-center justify-center rounded-full bg-primary font-heading text-xl text-primary-foreground">
+        {initials(doctor.name)}
+      </span>
+      <span className="mt-3 text-[11px] tracking-wide text-muted-foreground uppercase">
+        Photo to follow
       </span>
     </div>
   );

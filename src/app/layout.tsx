@@ -32,18 +32,19 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${hospital.name} · Nespak, Lahore`,
+    default: `${hospital.name} · PGECHS, Lahore`,
     template: `%s · ${hospital.name}`,
   },
   description: hospital.description,
   keywords: [
     "Ruqayya Medical Center",
-    "hospital Nespak Lahore",
-    "emergency Ghazi Chowk",
+    "hospital PGECHS Lahore",
+    "hospital near WAPDA Town Lahore",
+    "emergency PGECHS Phase 1",
     "laparoscopic surgeon Lahore",
-    "gynecologist Nespak",
+    "gynecologist WAPDA Town",
     "24/7 hospital Lahore",
-    "Chughtai Lab Nespak",
+    "Chughtai Lab PGECHS",
     "Chughtai Lab collection centre Lahore",
   ],
   openGraph: {

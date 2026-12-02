@@ -11,12 +11,12 @@ export type FacilityPhoto = {
 export const photos = {
   facadeHero: {
     id: "facade",
-    src: "/media/facade-hero.jpg",
-    alt: "Ruqayya Medical Center at night on Sutlej Avenue: lit RUQAYYA MEDICAL CENTER and RUQAYYA CLINIC signs, Hafiz Medicos at street level, digital X-ray board, and parking in front",
-    caption: "The building at night — Ruqayya Medical Center, Ruqayya Clinic, Hafiz Medicos, and parking on Sutlej Avenue.",
+    src: "/media/facade-night.jpg",
+    alt: "Ruqayya Medical Center at night in PGECHS Phase 1, near WAPDA Town: full lit RUQAYYA MEDICAL CENTER sign with the Q visible, RUQAYYA CLINIC, Hafiz Medicos at street level, digital X-ray board, and parking in front",
+    caption: "The building at night — Ruqayya Medical Center, Ruqayya Clinic, and Hafiz Medicos, 103 C-2, PGECHS Phase 1.",
     place: "Street",
-    width: 1448,
-    height: 1086,
+    width: 1024,
+    height: 768,
   },
   receptionPartnership: {
     id: "reception-partnership",

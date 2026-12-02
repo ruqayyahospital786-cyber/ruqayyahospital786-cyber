@@ -10,7 +10,7 @@ export function SiteFooter() {
           <p className="font-heading text-2xl">{hospital.name}</p>
           <p className="text-sm text-primary-foreground/80">{hospital.urduLine}</p>
           <p className="text-sm leading-relaxed text-primary-foreground/75">
-            Multi-specialty hospital care in Nespak Housing Scheme — emergency,
+            Multi-specialty hospital care in PGECHS Phase 1, near WAPDA Town — emergency,
             clinics, surgery, diagnostics, and pharmacy under one roof.
           </p>
         </div>
@@ -36,6 +36,12 @@ export function SiteFooter() {
             className="mt-1 block text-sm font-medium underline underline-offset-4"
           >
             WhatsApp {hospital.whatsappDisplay}
+          </a>
+          <a
+            href={`https://wa.me/${hospital.whatsappAlt}`}
+            className="mt-1 block text-sm font-medium underline underline-offset-4"
+          >
+            WhatsApp {hospital.whatsappAltDisplay}
           </a>
           <a
             href={`mailto:${hospital.email}`}

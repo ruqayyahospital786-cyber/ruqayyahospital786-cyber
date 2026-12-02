@@ -28,10 +28,10 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-border/80 bg-background/90 backdrop-blur-md">
       <div className="bg-primary text-primary-foreground">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-1.5 text-xs sm:text-sm">
-          <p className="font-medium tracking-wide">
-            24/7 emergency · Nespak Housing Scheme, Lahore
+          <p className="min-w-0 truncate font-medium tracking-wide">
+            24/7 emergency · PGECHS Phase 1, near WAPDA Town, Lahore
           </p>
-          <div className="flex items-center gap-4">
+          <div className="flex shrink-0 items-center gap-3 sm:gap-4">
             <a
               href={`tel:${hospital.phoneTel}`}
               className="inline-flex items-center gap-1.5 font-semibold underline-offset-2 hover:underline"
@@ -46,7 +46,16 @@ export function SiteHeader() {
               className="hidden items-center gap-1.5 font-semibold underline-offset-2 hover:underline sm:inline-flex"
             >
               <WhatsAppIcon className="size-3.5" />
-              WhatsApp
+              {hospital.whatsappDisplay}
+            </a>
+            <a
+              href={whatsappLink(defaultWhatsappMessage, "alt")}
+              target="_blank"
+              rel="noreferrer"
+              className="hidden items-center gap-1.5 font-semibold underline-offset-2 hover:underline md:inline-flex"
+            >
+              <WhatsAppIcon className="size-3.5" />
+              {hospital.whatsappAltDisplay}
             </a>
           </div>
         </div>
@@ -61,7 +70,7 @@ export function SiteHeader() {
               {hospital.name}
             </span>
             <span className="block text-xs text-muted-foreground">
-              Nespak · Lahore
+              PGECHS · Lahore
             </span>
           </span>
         </Link>

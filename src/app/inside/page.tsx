@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Inside the center",
-  "See Ruqayya Medical Center: the Sutlej Avenue front, reception, OPD, digital X-ray lab, Hafiz Medicos, and inpatient ward in Nespak, Lahore."
+  "See Ruqayya Medical Center: the PGECHS Phase 1 front, reception, OPD, digital X-ray lab, Hafiz Medicos, and inpatient ward near WAPDA Town, Lahore."
 );
 
 export default function InsidePage() {

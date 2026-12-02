@@ -30,7 +30,7 @@ function RuqayyaLockup({ inverted = false }: { inverted?: boolean }) {
             inverted ? "text-primary-foreground/70" : "text-muted-foreground"
           )}
         >
-          Nespak · Lahore
+          PGECHS · Lahore
         </span>
       </span>
     </div>

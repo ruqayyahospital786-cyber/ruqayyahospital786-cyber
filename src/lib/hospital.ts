@@ -4,23 +4,26 @@ export const hospital = {
   tagline: "Trusted care, close to home.",
   urduLine: "آپ کے قریب، معتبر طبی دیکھ بھال",
   description:
-    "Ruqayya Medical Center is a trusted multi-specialty hospital in Nespak Housing Scheme, Lahore. We provide accessible, patient-centered care with modern diagnostics, surgical facilities, 24/7 emergency cover, and experienced specialists.",
+    "Ruqayya Medical Center is a trusted multi-specialty hospital in PGECHS Phase 1, near WAPDA Town, Lahore. We provide accessible, patient-centered care with modern diagnostics, surgical facilities, 24/7 emergency cover, and experienced specialists.",
   address: {
-    line1: "103-C2, Sutlej Avenue",
-    line2: "Nespak Housing Scheme, Block C-2",
-    landmark: "Near Ghazi Chowk",
+    line1: "103 C-2",
+    line2: "Punjab Government Employees Cooperative Housing Society (PGECHS) Phase 1",
+    landmark: "Near WAPDA Town",
     city: "Lahore",
     region: "Punjab",
     country: "Pakistan",
     postalCode: "54770",
-    mapsQuery: "Ruqayya Medical Center, Nespak Housing Scheme, Lahore",
+    mapsQuery:
+      "103 C-2, Punjab Government Employees Cooperative Housing Society (PGECHS) Phase 1, near WAPDA Town, Lahore",
     lat: 31.438414,
     lng: 74.285817,
   },
   phoneDisplay: "0300 9400020",
   phoneTel: "+923009400020",
-  whatsapp: "923124567497",
-  whatsappDisplay: "0312 4567497",
+  whatsapp: "923209400020",
+  whatsappDisplay: "0320 9400020",
+  whatsappAlt: "923009400020",
+  whatsappAltDisplay: "0300 9400020",
   email: "ruqayyahospital786@gmail.com",
   hours: "Open 24 hours — emergency and critical care never close",
   clinicHours:
@@ -32,7 +35,7 @@ export const labPartner = {
   url: "https://chughtailab.com/",
   role: "Pathology collection partner",
   plaque: "Chughtai Lab collection centre — the plaque on our reception wall",
-  line: "The sample is taken at our granite desk. The report is Chughtai Lab’s. You do not leave Nespak for a vial, and families already know the name on the report.",
+  line: "The sample is taken at our granite desk. The report is Chughtai Lab’s. You do not leave the building for a vial, and families already know the name on the report.",
   points: [
     { t: "Collected here", d: "Phlebotomy at reception, under the same Ruqayya mark as the clinics." },
     { t: "Reported by Chughtai", d: "Pathology goes through Chughtai Lab — a national network, not a nameless counter." },
@@ -68,7 +71,7 @@ export const services: Service[] = [
       "Round-the-clock emergency desk and on-call clinical cover",
       "Rapid assessment for trauma, chest pain, breathing difficulty, and acute medical illness",
       "Critical-care support with a path to inpatient beds when needed",
-      "Direct phone line so families in Nespak and Township can reach us before they arrive",
+      "Direct phone line so families near WAPDA Town can reach us before they arrive",
     ],
     audience: "Families who need a hospital they can reach at 2 a.m., not only at 2 p.m.",
   },
@@ -84,13 +87,13 @@ export const services: Service[] = [
       "Continuity of care: labs, pharmacy, and review in one place",
       "Clear next-visit instructions before you leave the desk",
     ],
-    audience: "Residents of Nespak, Township, and nearby societies who want local specialists.",
+    audience: "Residents of PGECHS, WAPDA Town, and nearby societies who want local specialists.",
   },
   {
     slug: "surgery",
     title: "General & Laparoscopic Surgery",
     summary:
-      "Elective and urgent surgery led by Prof. Dr. Mohammad Akmal Shafiq, including minimally invasive laparoscopic procedures.",
+      "Elective and urgent surgery led by Dr. Mohammad Akmal Shafiq, including laparoscopic gallbladder and hernia surgery, thyroid, breast, varicose veins, and haemorrhoids.",
     details: [
       "Hernia, gallbladder, thyroid, breast, and abdominal surgery",
       "Laparoscopic (keyhole) options where clinically appropriate",
@@ -103,25 +106,25 @@ export const services: Service[] = [
     slug: "orthopedics",
     title: "Orthopedics, Trauma & Joint Replacement",
     summary:
-      "Bone, joint, and injury care with Dr. Waqas Ahmad Bhullar — fractures, trauma, and arthroplasty in the same hospital as X-ray and pharmacy.",
+      "Hip and knee replacement, joint reconstruction, trauma, and sports injuries with Dr. Waqas Ahmad Bhullar, with digital X-ray in the same building.",
     details: [
-      "Fracture and trauma assessment, including injuries that cannot wait for a weekday downtown list",
-      "Arthroplasty (joint replacement) consultation and follow-up",
-      "Clinic review of pain, stiffness, and post-injury mobility",
+      "Hip and knee replacement, including complex joint replacement",
+      "Joint reconstruction, arthroscopy, and sports injuries",
+      "Trauma and fracture care, paediatric orthopedics, and elbow reconstruction",
       "Digital X-ray on site, then a clear next step — rest, plaster, or theatre",
     ],
-    audience: "Patients with bone and joint problems who need a named orthopedic surgeon in Nespak.",
+    audience: "Patients with bone and joint problems who need a named orthopedic surgeon near WAPDA Town.",
   },
   {
     slug: "gynecology",
     title: "Gynecology",
     summary:
-      "Women’s health clinics with Dr. Shazia Ali — antenatal care, gynecologic consultation, and discreet evening hours.",
+      "Women’s health with Dr. Shazia Ali, Consultant Gynaecologist and Obstetrician — reproductive health, pregnancy care, and menopause, at Ruqayya Medical Center.",
     details: [
-      "Antenatal visits, menstrual and fertility-related concerns, and routine women’s health",
-      "Evening clinics designed for working women and families",
-      "Coordination with diagnostics and pharmacy in the same building",
-      "Respectful, private consultation rooms",
+      "Women’s reproductive health, menstrual disorders, PCOS, and infertility assessment",
+      "Pregnancy care, high-risk pregnancy, antenatal and postnatal care",
+      "Menopausal health and preventive women’s healthcare",
+      "Private consultation in the same building as diagnostics and pharmacy",
     ],
     audience: "Women who prefer a neighbourhood hospital over a downtown waiting lounge.",
   },
@@ -129,14 +132,14 @@ export const services: Service[] = [
     slug: "dermatology",
     title: "Dermatology & Cosmetology",
     summary:
-      "Skin, hair, and facial aesthetic care with Dr. Asim Suhail — medical dermatology and cosmetic consultation in the same hospital.",
+      "Skin, hair, and aesthetic care with Dr. Asim Suhail — MCPS Dermatology, DABRM, Diplomate in Facial Aesthetics — including The Clear Skin by Asim at this hospital.",
     details: [
-      "Medical dermatology for rashes, acne, pigmentation, hair, and chronic skin disease",
-      "Facial aesthetic and cosmetology consultation",
-      "Private clinic rooms and a clear plan before any procedure",
+      "General dermatology, acne and scarring, pigmentation, hair and scalp",
+      "Skin rejuvenation, laser procedures, and regenerative aesthetics",
+      "Evidence-based care with 17+ years of dermatology and aesthetic practice",
       "Follow-up in the same building as pharmacy and labs",
     ],
-    audience: "Patients who want a named dermatologist in Nespak, not a mall-counter skin clinic.",
+    audience: "Patients who want a named dermatologist near WAPDA Town, not a mall-counter skin clinic.",
   },
   {
     slug: "medicine",
@@ -147,7 +150,7 @@ export const services: Service[] = [
       "Chronic disease follow-up and acute medical care",
       "Health checks and investigation review",
       "Referral into surgery, gynecology, or psychology when needed",
-      "Evening clinic access with Dr. Waseem Iqbal",
+      "Evening clinic with Prof. Dr. Waseem Iqbal, founder and owner of Ruqayya Medical Center",
     ],
     audience: "Adults who need a physician they can return to, not a one-off counter visit.",
   },
@@ -168,14 +171,14 @@ export const services: Service[] = [
     slug: "physiotherapy",
     title: "Physiotherapy & Pain Management",
     summary:
-      "Movement, joint, and pain care with Dr. Faisal — DPT and orthopedic manual therapy, with a postgraduate diploma in pain management.",
+      "Movement, joint, and pain care with Dr. Faisal, Dr. Sana Ali, and Dr. Mehwish Ashfaq — DPT-trained physiotherapists covering orthopedic manual therapy, musculoskeletal therapy, and rehabilitation.",
     details: [
       "Assessment and treatment of musculoskeletal pain and stiffness",
       "Orthopedic manual therapy after injury, surgery, or long-standing joint problems",
       "Pain-management plans that sit beside the orthopedic and medical clinics",
       "Clinic hours confirmed at reception",
     ],
-    audience: "Patients who need skilled hands-on therapy without leaving Nespak.",
+    audience: "Patients who need skilled hands-on therapy without leaving PGECHS.",
   },
   {
     slug: "diagnostics",
@@ -197,25 +200,12 @@ export const services: Service[] = [
     summary:
       "The ground-floor pharmacy of Ruqayya Medical Center, run by its owner. Collect the script downstairs before you go home.",
     details: [
-      "Hafiz Medicos is the in-house pharmacy at street level on Sutlej Avenue",
+      "Hafiz Medicos is the in-house pharmacy at street level",
       "Meet the owner at the counter — this is not an anonymous chain shop",
       "Dispensing for OPD, admitted patients, and walk-in prescriptions",
       "Ask reception if a medicine is in stock before you leave the clinic desk",
     ],
     audience: "Anyone who should not have to hunt for a late-night pharmacy after discharge.",
-  },
-  {
-    slug: "online-consultation",
-    title: "Online Consultations",
-    summary:
-      "Video or phone review with our specialists when travel is difficult — follow-ups, second opinions, and first advice.",
-    details: [
-      "Book an online slot through WhatsApp or the appointment form",
-      "Share previous reports before the call when you have them",
-      "Escalate to an in-person visit if the doctor advises examination",
-      "Same specialists you would see in clinic — not an anonymous call centre",
-    ],
-    audience: "Patients outside Lahore, or families who need a first conversation tonight.",
   },
 ];
 
@@ -235,6 +225,18 @@ export type Doctor = {
   experience: string;
   clinic: string;
   bio: string;
+  bioParagraphs?: string[];
+  quote?: string;
+  practiceNote?: string;
+  roleNote?: string;
+  showFullCard?: boolean;
+  qualifications?: string[];
+  consultationLocations?: { when?: string; where: string }[];
+  expertise?: { title: string; detail: string }[];
+  publications?: string[];
+  responsibilities?: string[];
+  philosophy?: { lead: string; points: { title: string; detail: string }[] };
+  profileContacts?: { label: string; value: string; href?: string }[];
   focus: string[];
   portrait?: DoctorPortrait;
 };
@@ -243,58 +245,182 @@ export const doctors: Doctor[] = [
   {
     slug: "dr-waseem-iqbal",
     name: "Prof. Dr. Waseem Iqbal",
-    honorific: "Professor · Consultant Physician",
-    specialty: "General Medicine",
-    credentials: "MBBS · Consultant Physician",
-    experience: "Physician in adult medicine",
-    clinic: "Medicine clinic off the main reception; hours confirmed at the desk.",
-    bio: "Prof. Dr. Waseem Iqbal is the consultant physician whose name is on the reception door. He sees adult medical patients for everyday illness and longer-term conditions — fever, chest complaints, diabetes, blood pressure, and the investigations that should sit behind a clear plan.",
+    honorific: "Consultant Physician | Professor of Medicine",
+    specialty: "Consultant Physician",
+    credentials: "MBBS, FCPS, MAES, CHPE",
+    experience: "25+ years of clinical and academic experience",
+    showFullCard: true,
+    clinic:
+      "Morning: Hameed Latif Hospital, Lahore. Evening: Ruqayya Medical Center, Lahore.",
+    bio: "Prof. Dr. Waseem Iqbal is a highly experienced Consultant Physician with over 25 years of extensive clinical and academic experience at some of Lahore’s prestigious healthcare and medical education institutions.",
+    bioParagraphs: [
+      "Prof. Dr. Waseem Iqbal is a highly experienced Consultant Physician with over 25 years of extensive clinical and academic experience at some of Lahore’s prestigious healthcare and medical education institutions.",
+      "He has previously served as Vice Principal, Professor of Medicine, and Head of the Department of Medicine at a renowned private medical college, reflecting his strong academic leadership and commitment to excellence in medical practice.",
+      "With exceptional clinical expertise and a comprehensive approach to patient care, he provides consultation and management for a wide range of medical conditions, including Diabetes, Obesity, Hypertension, Cardiovascular Diseases, Gastrointestinal Disorders, Respiratory Diseases, and Rheumatological Conditions, among other general medical ailments.",
+      "Combining decades of clinical experience with academic excellence, Prof. Dr. Waseem Iqbal is committed to delivering evidence-based, personalized, and compassionate healthcare, with a focus on accurate diagnosis, effective treatment, and long-term disease management.",
+    ],
+    consultationLocations: [
+      { when: "Morning", where: "Hameed Latif Hospital, Lahore" },
+      { when: "Evening", where: "Ruqayya Medical Center, Lahore" },
+    ],
     focus: [
-      "Adult general medicine",
-      "Chronic disease follow-up",
-      "Acute medical assessment",
+      "Diabetes",
+      "Obesity",
+      "Hypertension",
+      "Cardiovascular diseases",
+      "Gastrointestinal disorders",
+      "Respiratory diseases",
+      "Rheumatological conditions",
+      "General medical ailments",
     ],
     portrait: {
       src: "/media/dr-waseem.jpg",
-      alt: "Prof. Dr. Waseem Iqbal, consultant physician at Ruqayya Medical Center",
+      alt: "Prof. Dr. Waseem Iqbal, consultant physician, professor of medicine, and owner of Ruqayya Medical Center",
       width: 1088,
       height: 1280,
     },
   },
   {
     slug: "prof-dr-mohammad-akmal-shafiq",
-    name: "Prof. Dr. Mohammad Akmal Shafiq",
-    honorific: "Professor of Surgery",
-    specialty: "General & Laparoscopic Surgeon",
-    credentials: "MBBS (King Edward Medical University), FCPS (Surgery)",
-    experience: "30+ years",
-    clinic: "Typically afternoon surgical clinic; confirm the day’s list with reception.",
-    bio: "Professor Shafiq is the surgical anchor of Ruqayya Medical Center. Patients across Lahore know him for hernia, gallbladder, thyroid, breast, and laparoscopic work — and for a calm explanation of what the operation will actually involve.",
+    name: "Dr. Mohammad Akmal Shafiq",
+    honorific:
+      "MBBS, FCPS, CHPE | Professor of Surgery | Consultant General & Laparoscopic Surgeon",
+    specialty: "Consultant General & Laparoscopic Surgeon",
+    credentials: "MBBS, FCPS, CHPE",
+    experience: "25+ years of surgical experience",
+    showFullCard: true,
+    clinic: "",
+    bio: "Dr. Mohammad Akmal Shafiq is a highly experienced Consultant General and Laparoscopic Surgeon with over 25 years of extensive surgical experience. With a distinguished background in surgical practice and medical education, he brings a wealth of clinical expertise and professional excellence to patient care.",
+    bioParagraphs: [
+      "Dr. Mohammad Akmal Shafiq is a highly experienced Consultant General and Laparoscopic Surgeon with over 25 years of extensive surgical experience. With a distinguished background in surgical practice and medical education, he brings a wealth of clinical expertise and professional excellence to patient care.",
+      "He has particular expertise in Minimally Invasive (Laparoscopic) Surgery, Gallbladder Surgery (Laparoscopic Cholecystectomy), Hernia Repair, Abdominoplasty (Tummy Tuck), Thyroid Surgery, Breast Surgery, Varicose Vein Surgery, and Haemorrhoid Surgery.",
+      "Combining decades of surgical experience with a patient-centred approach, Dr. Mohammad Akmal Shafiq is committed to providing safe, effective, evidence-based surgical care, with an emphasis on accurate diagnosis, appropriate treatment planning, and optimal patient outcomes.",
+    ],
+    consultationLocations: [
+      { where: "Evercare Hospital, Lahore" },
+      { where: "Ruqayya Medical Center, Lahore" },
+    ],
     focus: [
-      "Laparoscopic and open general surgery",
-      "Hernia, gallbladder, thyroid, and breast procedures",
-      "Emergency surgical assessment",
+      "Minimally invasive (laparoscopic) surgery",
+      "Gallbladder surgery (laparoscopic cholecystectomy)",
+      "Hernia repair",
+      "Abdominoplasty (tummy tuck)",
+      "Thyroid surgery",
+      "Breast surgery",
+      "Varicose vein surgery",
+      "Haemorrhoid surgery",
     ],
     portrait: {
-      src: "/media/dr-akmal.jpg",
-      alt: "Prof. Dr. Mohammad Akmal Shafiq, general and laparoscopic surgeon at Ruqayya Medical Center",
-      width: 680,
-      height: 680,
+      src: "/media/dr-akmal-portrait.jpg",
+      alt: "Dr. Mohammad Akmal Shafiq, consultant general and laparoscopic surgeon at Ruqayya Medical Center",
+      width: 496,
+      height: 845,
     },
   },
   {
     slug: "dr-waqas-ahmad-bhullar",
     name: "Dr. Waqas Ahmad Bhullar",
-    honorific: "Consultant Orthopedic, Trauma & Arthroplasty Surgeon",
-    specialty: "Orthopedics, Trauma & Joint Replacement",
-    credentials: "Consultant Orthopedic, Trauma & Arthroplasty Surgeon",
-    experience: "Consultant orthopedic surgeon",
-    clinic: "Orthopedic clinic hours confirmed at reception.",
-    bio: "Dr. Waqas Ahmad Bhullar sees bone, joint, and injury patients at Ruqayya Medical Center. His clinic covers trauma, fractures, and arthroplasty — so a fall, a painful hip, or a knee that will not last the year can be assessed here, with digital X-ray in the same building.",
+    honorific: "Consultant Orthopedic & Trauma Surgeon",
+    specialty: "Hip & Knee Replacement | Joint Reconstruction | Trauma & Sports Injuries",
+    credentials: "MBBS, FCPS (Orthopedic Surgery)",
+    experience: "FCPS Orthopedic Surgery, 2021",
+    clinic: "Private practice at Ruqayya Medical Center. Also listed at Services Hospital, Lahore.",
+    bio: "Dr. Waqas Ahmad is a Consultant Orthopedic and Trauma Surgeon with specialized training and experience in orthopedic surgery, joint replacement and musculoskeletal disorders. He is dedicated to restoring mobility, relieving pain and improving quality of life through evidence-based orthopedic care.",
+    bioParagraphs: [
+      "Dr. Waqas Ahmad is a Consultant Orthopedic and Trauma Surgeon with specialized training and experience in orthopedic surgery, joint replacement and musculoskeletal disorders.",
+      "He completed his MBBS from Quaid-e-Azam Medical College, Bahawalpur, followed by postgraduate training in Orthopedic Surgery at Services Hospital, Lahore. He obtained his FCPS in Orthopedic Surgery from the College of Physicians and Surgeons of Pakistan in 2021.",
+      "With a special interest in hip and knee arthroplasty, joint reconstruction and arthroscopy, he is committed to providing comprehensive orthopedic care using modern surgical principles and evidence-based treatment approaches.",
+      "His approach combines clinical expertise, compassionate patient care and individualized treatment planning, with the ultimate goal of restoring mobility, reducing pain and helping patients return to their everyday activities.",
+    ],
+    quote: "A commitment to better movement and a pain-free life.",
+    qualifications: [
+      "FCPS — Orthopedic Surgery, College of Physicians and Surgeons of Pakistan (2021)",
+      "MBBS — Quaid-e-Azam Medical College, Bahawalpur (2013)",
+      "One-year Fellowship in Orthopedic Arthroplasty, Pakistan Orthopedic Association (2023)",
+      "APAC Primary Hip & Knee Bioskills, Chiang Mai University, Thailand (2024)",
+      "Primary Total Hip & Total Knee Arthroplasty Live and Cadaveric Surgery Workshop, Mayo Hospital (2023)",
+      "Basic & Advanced Ilizarov Course, Aga Khan (2023)",
+    ],
+    expertise: [
+      {
+        title: "Hip & Knee Replacement Surgery",
+        detail:
+          "Primary and complex joint replacement procedures for patients suffering from advanced arthritis and other degenerative joint conditions.",
+      },
+      {
+        title: "Joint Reconstruction & Arthroplasty",
+        detail:
+          "Surgical management of complex joint disorders, joint deformities and conditions affecting mobility.",
+      },
+      {
+        title: "Sports Injuries & Arthroscopy",
+        detail:
+          "Diagnosis and management of ligament injuries, meniscal injuries and other sports-related musculoskeletal conditions.",
+      },
+      {
+        title: "Trauma & Fracture Management",
+        detail:
+          "Comprehensive treatment of fractures, complex injuries and orthopedic trauma.",
+      },
+      {
+        title: "Pediatric Orthopedics",
+        detail:
+          "Assessment and treatment of childhood musculoskeletal conditions and orthopedic injuries.",
+      },
+      {
+        title: "Elbow Reconstruction",
+        detail:
+          "Management of complex elbow injuries, joint disorders and reconstructive conditions.",
+      },
+    ],
+    publications: [
+      "Gap Non-Union Managed in Radius and Ulna by Non-Vascularized Fibula Graft in Adults — PJMHS, 2022.",
+      "Management of Hallux Valgus in Adults by Chevron Corrective Osteotomy — PJMHS, 2022.",
+      "Comparison of Dynamic Compression Plate Versus Locking Compression Plate Used for Fixation of Humeral Fractures — MedERA, 2025.",
+    ],
+    practiceNote:
+      "Dr. Waqas Ahmad has gained extensive clinical and surgical experience through his postgraduate training and professional appointments at major tertiary-care teaching hospitals.",
+    responsibilities: [
+      "Management of complex orthopedic and trauma cases",
+      "Surgical management of fractures and musculoskeletal disorders",
+      "Joint replacement and reconstructive procedures",
+      "Supervision and teaching of postgraduate residents",
+      "Clinical research and academic activities",
+      "Multidisciplinary patient care",
+    ],
+    philosophy: {
+      lead: "Every patient deserves the opportunity to move without pain.",
+      points: [
+        {
+          title: "Patient-centered care",
+          detail: "Understanding every patient’s needs, expectations and lifestyle.",
+        },
+        {
+          title: "Evidence-based treatment",
+          detail:
+            "Choosing appropriate treatment strategies based on modern medical research and clinical expertise.",
+        },
+        {
+          title: "Restoring quality of life",
+          detail: "Helping patients regain mobility, independence and confidence.",
+        },
+      ],
+    },
+    consultationLocations: [
+      { where: "Services Hospital, Lahore" },
+      { where: "Ruqayya Medical Center, Lahore" },
+    ],
+    profileContacts: [
+      { label: "Phone", value: "+92 321 4300805", href: "tel:+923214300805" },
+      { label: "Email", value: "bhullar.ahmad@gmail.com", href: "mailto:bhullar.ahmad@gmail.com" },
+    ],
     focus: [
-      "Trauma and fracture care",
-      "Arthroplasty (joint replacement) consultation",
-      "Orthopedic clinic follow-up after injury or surgery",
+      "Hip and knee replacement",
+      "Joint reconstruction and arthroplasty",
+      "Sports injuries and arthroscopy",
+      "Trauma and fracture management",
+      "Pediatric orthopedics",
+      "Elbow reconstruction",
     ],
     portrait: {
       src: "/media/dr-waqas.jpg",
@@ -306,44 +432,76 @@ export const doctors: Doctor[] = [
   {
     slug: "dr-shazia-ali",
     name: "Dr. Shazia Ali",
-    honorific: "Consultant",
-    specialty: "Gynecologist",
-    credentials: "MBBS, MCPS, FCPS",
-    experience: "15+ years",
-    clinic: "Evening clinics, typically 7:30–9:30 pm, Monday to Friday.",
-    bio: "Dr. Shazia Ali provides women’s health care in the hours many working patients can actually attend. Her practice covers antenatal care, gynecologic consultation, and ongoing women’s health in a private clinic setting.",
+    honorific: "MBBS, MCPS, FCPS, CMT | Consultant Gynaecologist & Obstetrician",
+    specialty: "Consultant Gynaecologist & Obstetrician",
+    credentials: "MBBS, MCPS, FCPS, CMT",
+    experience: "15–18 years in women’s healthcare",
+    clinic: "",
+    bio: "Dr. Shazia Ali is an experienced Consultant Gynaecologist and Obstetrician with 15–18 years of extensive clinical experience in women’s healthcare. She is dedicated to providing comprehensive, compassionate, and evidence-based care to women at different stages of life.",
+    bioParagraphs: [
+      "Dr. Shazia Ali is an experienced Consultant Gynaecologist and Obstetrician with 15–18 years of extensive clinical experience in women’s healthcare. She is dedicated to providing comprehensive, compassionate, and evidence-based care to women at different stages of life.",
+      "With a strong academic background and extensive clinical expertise, she provides consultation and management for a wide range of gynaecological and obstetric conditions, including Women’s Reproductive Health, Menstrual Disorders, Polycystic Ovary Syndrome (PCOS), Infertility Assessment, Pregnancy Care, High-Risk Pregnancy, Antenatal and Postnatal Care, and Menopausal Health.",
+      "Her approach focuses on individualized treatment, preventive women’s healthcare, maternal well-being, and the delivery of safe and quality medical care.",
+      "Combining years of clinical experience with a compassionate approach, Dr. Shazia Ali is committed to supporting women through every stage of their reproductive and maternal health journey.",
+    ],
+    consultationLocations: [{ where: "Ruqayya Medical Center, Lahore" }],
     focus: [
-      "Antenatal and gynecologic consultation",
-      "Women’s health follow-up",
-      "Evening appointments for working families",
+      "Women’s reproductive health",
+      "Menstrual disorders",
+      "Polycystic ovary syndrome (PCOS)",
+      "Infertility assessment",
+      "Pregnancy care and high-risk pregnancy",
+      "Antenatal and postnatal care",
+      "Menopausal health",
     ],
     portrait: {
-      src: "/media/dr-shazia.jpg",
-      alt: "Dr. Shazia Ali, gynecologist at Ruqayya Medical Center",
-      width: 680,
-      height: 680,
+      src: "/media/dr-shazia-portrait.jpg",
+      alt: "Dr. Shazia Ali, consultant gynaecologist and obstetrician at Ruqayya Medical Center",
+      width: 460,
+      height: 684,
     },
   },
   {
     slug: "dr-asim-suhail",
     name: "Dr. Asim Suhail",
-    honorific: "Consultant Dermatologist & Cosmetologist",
-    specialty: "Dermatologist, Cosmetologist",
+    honorific: "Consultant Dermatologist & Aesthetic Physician",
+    specialty: "Dermatology & Aesthetic Medicine",
     credentials:
-      "MBBS, MCPS (Dermatology), AACME (USA), Professional Diploma in Facial Aesthetic (USA)",
-    experience: "Consultant dermatologist and cosmetologist",
-    clinic: "Dermatology clinic hours confirmed at reception.",
-    bio: "Dr. Asim Suhail sees skin, hair, and facial aesthetic patients at Ruqayya Medical Center. The clinic covers medical dermatology — acne, pigmentation, rashes, chronic skin disease — and cosmetology, with the same private-room standard as the rest of the specialist panel.",
+      "MCPS (Dermatology), DABRM, Diplomate in Facial Aesthetics",
+    experience: "17+ years in dermatology and aesthetic medicine",
+    clinic:
+      "The Clear Skin by Asim, at Ruqayya Medical Center. Clinic hours confirmed at reception.",
+    bio: "Dr. Asim Suhail is an experienced dermatologist with more than 17 years in dermatology and aesthetic medicine. He holds MCPS (Dermatology), is a Diplomate of the American Board of Regenerative Medicine (DABRM), and a Diplomate in Facial Aesthetics.",
+    bioParagraphs: [
+      "Dr. Asim Suhail is an experienced dermatologist with extensive clinical experience spanning over 17 years in dermatology and aesthetic medicine. He holds MCPS (Dermatology) and is a Diplomate of the American Board of Regenerative Medicine (DABRM) as well as Diplomate in Facial Aesthetics.",
+      "With more than 16 years of experience as Consultant Dermatologist at Sheikh Zayed Hospital Lahore, alongside 16 years of private clinical practice, Dr. Asim has developed a strong commitment to providing evidence-based dermatological care and advanced aesthetic solutions.",
+      "His clinical interests encompass general dermatology, acne and acne scarring, pigmentation disorders, hair and scalp conditions, skin rejuvenation, laser procedures, and regenerative aesthetic treatments.",
+      "His approach combines sound clinical judgment, modern treatment technologies, individualized patient care, and a commitment to natural-looking results.",
+    ],
+    quote:
+      "Healthy skin is not merely about appearance; it is about confidence, wellbeing, and quality of life.",
+    practiceNote:
+      "At The Clear Skin by Asim, our philosophy is to combine medical expertise with modern technology, prioritizing patient safety, ethical practice, personalized treatment plans, and lasting skin health.",
+    qualifications: [
+      "MCPS (Dermatology) — 2009",
+      "DABRM — Diplomate, American Board of Regenerative Medicine — 2025",
+      "Diplomate in Facial Aesthetics",
+      "More than 16 years as Senior Consultant Dermatologist at Sheikh Zayed Hospital, Lahore",
+      "16 years of private dermatology and aesthetic clinical practice in Lahore",
+      "17 years as a visiting consultant at outstation clinics",
+    ],
     focus: [
-      "Medical dermatology for skin, hair, and nails",
-      "Facial aesthetic and cosmetology consultation",
-      "Follow-up plans you can complete in this building",
+      "General dermatology",
+      "Acne and acne scarring",
+      "Pigmentation disorders",
+      "Hair and scalp conditions",
+      "Skin rejuvenation, laser procedures, and regenerative aesthetics",
     ],
     portrait: {
-      src: "/media/dr-asim.jpg",
+      src: "/media/dr-asim-portrait.jpg",
       alt: "Dr. Asim Suhail, dermatologist and cosmetologist at Ruqayya Medical Center",
-      width: 800,
-      height: 800,
+      width: 410,
+      height: 486,
     },
   },
   {
@@ -389,6 +547,36 @@ export const doctors: Doctor[] = [
       height: 1357,
     },
   },
+  {
+    slug: "dr-sana-ali",
+    name: "Dr. Sana Ali",
+    honorific: "Physiotherapist",
+    specialty: "Physiotherapy · Musculoskeletal Physical Therapy",
+    credentials: "DPT (UOL), MS (Musculoskeletal Physical Therapy) UOL",
+    experience: "Doctor of Physical Therapy",
+    clinic: "Physiotherapy clinic hours confirmed at reception.",
+    bio: "Dr. Sana Ali is a physical therapist at Ruqayya Medical Center. She holds a Doctor of Physical Therapy and an MS in Musculoskeletal Physical Therapy from the University of Lahore, and sees patients for joint, muscle, and movement problems in the same building as X-ray and the orthopedic clinic.",
+    focus: [
+      "Musculoskeletal physiotherapy",
+      "Rehabilitation after injury or surgery",
+      "Joint, muscle, and movement care",
+    ],
+  },
+  {
+    slug: "dr-mehwish-ashfaq",
+    name: "Dr. Mehwish Ashfaq",
+    honorific: "Physiotherapist",
+    specialty: "Physiotherapy",
+    credentials: "DPT (Riphah International University Lahore)",
+    experience: "Ex House Officer, Ghurki Trust Teaching Hospital",
+    clinic: "Physiotherapy clinic hours confirmed at reception.",
+    bio: "Dr. Mehwish Ashfaq is a physical therapist at Ruqayya Medical Center. She holds a Doctor of Physical Therapy from Riphah International University Lahore and has served as House Officer at Ghurki Trust Teaching Hospital. She sees patients for joint, muscle, and movement problems in the same building as X-ray and the orthopedic clinic.",
+    focus: [
+      "Physiotherapy and rehabilitation",
+      "Musculoskeletal assessment and treatment",
+      "Post-injury and post-hospital movement care",
+    ],
+  },
 ];
 
 export function getService(slug: string) {
@@ -399,8 +587,9 @@ export function getDoctor(slug: string) {
   return doctors.find((d) => d.slug === slug);
 }
 
-export function whatsappLink(message: string) {
-  return `https://wa.me/${hospital.whatsapp}?text=${encodeURIComponent(message)}`;
+export function whatsappLink(message: string, number: "primary" | "alt" = "primary") {
+  const wa = number === "alt" ? hospital.whatsappAlt : hospital.whatsapp;
+  return `https://wa.me/${wa}?text=${encodeURIComponent(message)}`;
 }
 
 export function emailLink(subject: string, body: string) {
@@ -410,7 +599,7 @@ export function emailLink(subject: string, body: string) {
 export const digitalXray = {
   name: "Digital X-ray lab",
   kicker: "Diagnostics in this building",
-  lead: "The DIGITAL X-RAY board on Sutlej Avenue is not decoration. Inside is a working lab: the table and tube, a digital console, and films that go straight back to your doctor — surgery, orthopedics, emergency, or clinic.",
+  lead: "The DIGITAL X-RAY board on the building is not decoration. Inside is a working lab: the table and tube, a digital console, and films that go straight back to your doctor — surgery, orthopedics, emergency, or clinic.",
   steps: [
     { t: "The room", d: "Lie on the table or stand at the wall bucky. The tube is here; you are not sent to another campus." },
     { t: "The console", d: "The image appears on the workstation. A lightbox and printer sit beside it if a hard copy is needed." },
@@ -430,7 +619,7 @@ export const defaultWhatsappMessage =
 
 export const dummyBooking = {
   name: "Ahsan Ikram",
-  phone: "0312 4567497",
+  phone: "0320 9400020",
   visitType: "In-person visit" as const,
   doctor: "Dr. Shazia Ali",
   service: "Gynecology",
@@ -467,4 +656,4 @@ export const mapsDirections = `https://www.google.com/maps/dir/?api=1&destinatio
   hospital.address.mapsQuery
 )}`;
 
-export const mapsEmbed = `https://maps.google.com/maps?q=${hospital.address.lat},${hospital.address.lng}&z=16&output=embed`;
+export const mapsEmbed = `https://maps.google.com/maps?q=${encodeURIComponent(hospital.address.mapsQuery)}&z=16&output=embed`;

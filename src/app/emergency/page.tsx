@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "24/7 Emergency",
-  "Ruqayya Medical Center emergency and critical care is open 24 hours at 103-C2, Nespak Housing Scheme, Lahore. Call 0300 9400020."
+  "Ruqayya Medical Center emergency and critical care is open 24 hours at 103 C-2, PGECHS Phase 1, near WAPDA Town, Lahore. Call 0300 9400020."
 );
 
 export default function EmergencyPage() {

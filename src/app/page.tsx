@@ -3,6 +3,7 @@ import {
   doctors,
   hospital,
   mapsDirections,
+  mapsEmbed,
   services,
   whatsappLink,
   defaultWhatsappMessage,
@@ -20,24 +21,26 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   hospital.name,
-  "24/7 emergency, specialist clinics, laparoscopic surgery, gynecology, medicine, psychology, diagnostics, and pharmacy in Nespak Housing Scheme, Lahore."
+  "24/7 emergency, specialist clinics, laparoscopic surgery, gynecology, medicine, psychology, diagnostics, and pharmacy in PGECHS Phase 1, near WAPDA Town, Lahore."
 );
 
 export default function Home() {
   return (
     <div>
-      <section className="grid lg:min-h-[78vh] lg:grid-cols-2">
-        <div className="relative order-1 h-[52vh] min-h-72 lg:order-2 lg:min-h-[78vh]">
+      <section className="grid lg:grid-cols-2 lg:items-stretch">
+        <div className="relative order-1 aspect-[4/3] w-full lg:order-2 lg:aspect-auto lg:min-h-full">
           <FacilityImage
             photo={photos.facadeHero}
             fill
             priority
             sizes="(max-width: 1024px) 100vw, 50vw"
+            objectFit="contain"
             objectPosition="center"
+            className="bg-ink"
           />
           <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/70 to-transparent px-5 py-5">
             <p className="text-[11px] font-semibold tracking-[0.2em] text-gold uppercase">
-              Sutlej Avenue after dark
+              PGECHS Phase 1, after dark
             </p>
             <p className="mt-1 font-heading text-lg text-white">
               Ruqayya Clinic · Digital X-ray · Hafiz Medicos
@@ -46,10 +49,10 @@ export default function Home() {
         </div>
         <div className="order-2 flex flex-col justify-center bg-cream px-4 py-12 lg:order-1 lg:px-12 xl:px-16">
           <p className="text-xs font-semibold tracking-[0.22em] text-gold-foreground uppercase">
-            Multi-specialty hospital · Nespak Housing Scheme
+            Multi-specialty hospital · PGECHS Phase 1
           </p>
           <h1 className="mt-4 max-w-xl font-heading text-4xl leading-[1.08] text-ink sm:text-5xl xl:text-6xl">
-            This is the building on Sutlej Avenue.
+            This is the building in PGECHS Phase 1.
             <span className="mt-2 block text-primary">Walk in when you need it.</span>
           </h1>
           <p
@@ -149,9 +152,9 @@ export default function Home() {
           </h2>
           <p className="mt-4 leading-relaxed text-muted-foreground">
             Reception sits under the Ruqayya Medical Center mark. Prof. Dr.
-            Waseem Iqbal’s clinic is the first door on the left. Chughtai Lab
-            collects on the right. If it is an emergency, say so — they will
-            not send you to a booking form.
+            Waseem Iqbal — founder and owner — has his clinic as the first door
+            on the left. Chughtai Lab collects on the right. If it is an
+            emergency, say so — they will not send you to a booking form.
           </p>
           <Link
             href="/inside"
@@ -197,7 +200,7 @@ export default function Home() {
             A medical center that behaves like a neighbourhood, not a marketplace.
           </h2>
           <p className="mt-4 text-muted-foreground leading-relaxed">
-            Most people in Nespak currently find Ruqayya through listing apps.
+            Most people near WAPDA Town currently find Ruqayya through listing apps.
             This site is the hospital speaking for itself: who is on the panel,
             what the rooms look like, and how to book without a middleman.
           </p>
@@ -206,11 +209,11 @@ export default function Home() {
           {[
             {
               t: "Local, not distant",
-              d: "103-C2, Sutlej Avenue, near Ghazi Chowk. If you live in Nespak or Township, this is a short drive — not a ring-road appointment.",
+              d: "103 C-2, PGECHS Phase 1, near WAPDA Town. If you live nearby, this is a short drive — not a ring-road appointment.",
             },
             {
               t: "Specialists you can name",
-              d: "Prof. Dr. Waseem Iqbal, Prof. Dr. Mohammad Akmal Shafiq, Dr. Waqas Ahmad Bhullar, Dr. Shazia Ali, Dr. Asim Suhail, Ms. Najma Badar, and Dr. Faisal — not an anonymous roster.",
+              d: "Prof. Dr. Waseem Iqbal, Dr. Mohammad Akmal Shafiq, Dr. Waqas Ahmad Bhullar, Dr. Shazia Ali, Dr. Asim Suhail, Ms. Najma Badar, Dr. Faisal, Dr. Sana Ali, and Dr. Mehwish Ashfaq — not an anonymous roster.",
             },
             {
               t: "The full visit, finished here",
@@ -305,7 +308,7 @@ export default function Home() {
               Find us
             </p>
             <h2 className="mt-2 font-heading text-4xl text-ink">
-              103-C2, Nespak Housing Scheme
+              103 C-2, PGECHS Phase 1
             </h2>
             <p className="mt-4 leading-relaxed text-muted-foreground">
               Look for the red RUQAYYA CLINIC letters and the digital X-ray
@@ -327,7 +330,7 @@ export default function Home() {
           <div className="overflow-hidden rounded-3xl ring-1 ring-foreground/10">
             <iframe
               title="Map of Ruqayya Medical Center"
-              src={`https://maps.google.com/maps?q=${hospital.address.lat},${hospital.address.lng}&z=16&output=embed`}
+              src={mapsEmbed}
               className="h-80 w-full border-0"
               loading="lazy"
             />
